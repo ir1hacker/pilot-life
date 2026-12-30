@@ -27,4 +27,4 @@ The question bank contains 61 questions, not the previously discussed 300-questi
 There is no live SimBrief API integration, Aerofly telemetry integration, airline contract system, or real-time ATC connection in this bundle.
 Cloud state is loaded on sign-in/session start and saved after changes. Append-only logs merge on reconnect and offline flight deletions are retained; simultaneous edits to the same profile/scalar fields can still be last-write-wins.
 A full Vite production build and live Supabase round-trip could not be executed in this environment because the npm registry was unreachable. The source syntax and built-in domain tests were checked locally.
-All recorded flights, ranks, missions, qualifications and credits are simulated game data. They are not real-world flight training, licences, employment or financial value.
+All recorded flights, ranks, missions, qualifications and credits are simulated game data. They are not real-world flight training, licences, employment or financial value .
